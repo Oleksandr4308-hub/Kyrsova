@@ -1,0 +1,12 @@
+[
+  {
+    "FirstName": "fff",
+    "LastName": "aaa",
+    "SalaryAccountNumber": "123",
+    "DepartmentId": 22,
+    "PositionId": 1,
+    "WorkExperienceYears": 12,
+    "ProjectIds": [],
+    "Id": 1
+  }
+]

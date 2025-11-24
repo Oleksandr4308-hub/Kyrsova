@@ -1,0 +1,827 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\mappers\\departmentmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\mappers\\departmentmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\interfaces\\iworkerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\iworkerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\interfaces\\iprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\iprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\interfaces\\ipositionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\ipositionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\interfaces\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\models\\workermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\models\\workermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\mappers\\workermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\mappers\\workermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\services\\workerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\services\\workerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\dal\\entities\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EC4B6CE-E557-4822-944E-F6B4B1DC82FB}|Tests\\Tests.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\tests\\projectservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EC4B6CE-E557-4822-944E-F6B4B1DC82FB}|Tests\\Tests.csproj|solutionrelative:tests\\projectservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EC4B6CE-E557-4822-944E-F6B4B1DC82FB}|Tests\\Tests.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\tests\\workerservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EC4B6CE-E557-4822-944E-F6B4B1DC82FB}|Tests\\Tests.csproj|solutionrelative:tests\\workerservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EC4B6CE-E557-4822-944E-F6B4B1DC82FB}|Tests\\Tests.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\tests\\positionservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EC4B6CE-E557-4822-944E-F6B4B1DC82FB}|Tests\\Tests.csproj|solutionrelative:tests\\positionservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EC4B6CE-E557-4822-944E-F6B4B1DC82FB}|Tests\\Tests.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\tests\\departmentservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EC4B6CE-E557-4822-944E-F6B4B1DC82FB}|Tests\\Tests.csproj|solutionrelative:tests\\departmentservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\pl\\utils\\consolereader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|solutionrelative:pl\\utils\\consolereader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\pl\\utils\\consoleprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|solutionrelative:pl\\utils\\consoleprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\pl\\menu\\workermenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|solutionrelative:pl\\menu\\workermenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\pl\\menu\\searchmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|solutionrelative:pl\\menu\\searchmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\pl\\menu\\projectmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|solutionrelative:pl\\menu\\projectmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\pl\\menu\\positionmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|solutionrelative:pl\\menu\\positionmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\pl\\menu\\departmentmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|solutionrelative:pl\\menu\\departmentmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\dal\\repositories\\filerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\filerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\dal\\json\\jsonprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|solutionrelative:dal\\json\\jsonprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\dal\\json\\idataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|solutionrelative:dal\\json\\idataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\dal\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\dal\\entities\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\dal\\entities\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\dal\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\dal\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8363CA-F886-4106-A49D-81C3D680F223}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\dependency\\servicefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\dependency\\servicefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\mappers\\dtomappers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\mappers\\dtomappers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\mappers\\positionmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\mappers\\positionmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\mappers\\projectmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\mappers\\projectmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\models\\departmentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\models\\departmentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\models\\projectmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\models\\projectmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\models\\positionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\models\\positionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\services\\positionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\services\\positionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\services\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\services\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EC4B6CE-E557-4822-944E-F6B4B1DC82FB}|Tests\\Tests.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\tests\\tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9EC4B6CE-E557-4822-944E-F6B4B1DC82FB}|Tests\\Tests.csproj|solutionrelative:tests\\tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|solutionrelative:pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\pl\\menu\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F52960B-CC91-4D53-A9AA-5B15159CB10A}|PL\\PL.csproj|solutionrelative:pl\\menu\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|c:\\users\\\u0438\u043C\u044F\\source\\repos\\kursa4\\bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{58A08517-724A-4899-B21F-F1E4D0D5F4B1}|BLL\\BLL.csproj|solutionrelative:bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0418\u043C\u044F\\source\\repos\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IWorkerService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0418\u043C\u044F\\source\\repos\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IProjectService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0418\u043C\u044F\\source\\repos\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IPositionService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0418\u043C\u044F\\source\\repos\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IDepartmentService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 140,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WorkerMapper.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Mappers\\WorkerMapper.cs",
+              "RelativeDocumentMoniker": "BLL\\Mappers\\WorkerMapper.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Mappers\\WorkerMapper.cs",
+              "RelativeToolTip": "BLL\\Mappers\\WorkerMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:38:12.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WorkerModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Models\\WorkerModel.cs",
+              "RelativeDocumentMoniker": "BLL\\Models\\WorkerModel.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Models\\WorkerModel.cs",
+              "RelativeToolTip": "BLL\\Models\\WorkerModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:39:50.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IWorkerService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Interfaces\\IWorkerService.cs",
+              "RelativeDocumentMoniker": "BLL\\Interfaces\\IWorkerService.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Interfaces\\IWorkerService.cs",
+              "RelativeToolTip": "BLL\\Interfaces\\IWorkerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:36:24.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProjectService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Interfaces\\IProjectService.cs",
+              "RelativeDocumentMoniker": "BLL\\Interfaces\\IProjectService.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Interfaces\\IProjectService.cs",
+              "RelativeToolTip": "BLL\\Interfaces\\IProjectService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:36:08.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPositionService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Interfaces\\IPositionService.cs",
+              "RelativeDocumentMoniker": "BLL\\Interfaces\\IPositionService.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Interfaces\\IPositionService.cs",
+              "RelativeToolTip": "BLL\\Interfaces\\IPositionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:35:50.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IDepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Interfaces\\IDepartmentService.cs",
+              "RelativeDocumentMoniker": "BLL\\Interfaces\\IDepartmentService.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Interfaces\\IDepartmentService.cs",
+              "RelativeToolTip": "BLL\\Interfaces\\IDepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:35:27.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DepartmentMapper.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Mappers\\DepartmentMapper.cs",
+              "RelativeDocumentMoniker": "BLL\\Mappers\\DepartmentMapper.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Mappers\\DepartmentMapper.cs",
+              "RelativeToolTip": "BLL\\Mappers\\DepartmentMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:37:00.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WorkerService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Services\\WorkerService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\WorkerService.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Services\\WorkerService.cs",
+              "RelativeToolTip": "BLL\\Services\\WorkerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:41:38.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Entities\\Worker.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Worker.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Entities\\Worker.cs",
+              "RelativeToolTip": "DAL\\Entities\\Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:46:32.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProjectServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\Tests\\ProjectServiceTests.cs",
+              "RelativeDocumentMoniker": "Tests\\ProjectServiceTests.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\Tests\\ProjectServiceTests.cs",
+              "RelativeToolTip": "Tests\\ProjectServiceTests.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:55:12.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WorkerServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\Tests\\WorkerServiceTests.cs",
+              "RelativeDocumentMoniker": "Tests\\WorkerServiceTests.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\Tests\\WorkerServiceTests.cs",
+              "RelativeToolTip": "Tests\\WorkerServiceTests.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:55:29.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PositionServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\Tests\\PositionServiceTests.cs",
+              "RelativeDocumentMoniker": "Tests\\PositionServiceTests.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\Tests\\PositionServiceTests.cs",
+              "RelativeToolTip": "Tests\\PositionServiceTests.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:54:56.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DepartmentServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\Tests\\DepartmentServiceTests.cs",
+              "RelativeDocumentMoniker": "Tests\\DepartmentServiceTests.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\Tests\\DepartmentServiceTests.cs",
+              "RelativeToolTip": "Tests\\DepartmentServiceTests.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAgwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:54:33.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ConsoleReader.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Utils\\ConsoleReader.cs",
+              "RelativeDocumentMoniker": "PL\\Utils\\ConsoleReader.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Utils\\ConsoleReader.cs",
+              "RelativeToolTip": "PL\\Utils\\ConsoleReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:53:07.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ConsolePrinter.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Utils\\ConsolePrinter.cs",
+              "RelativeDocumentMoniker": "PL\\Utils\\ConsolePrinter.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Utils\\ConsolePrinter.cs",
+              "RelativeToolTip": "PL\\Utils\\ConsolePrinter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:52:50.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WorkerMenu.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Menu\\WorkerMenu.cs",
+              "RelativeDocumentMoniker": "PL\\Menu\\WorkerMenu.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Menu\\WorkerMenu.cs",
+              "RelativeToolTip": "PL\\Menu\\WorkerMenu.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:51:56.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SearchMenu.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Menu\\SearchMenu.cs",
+              "RelativeDocumentMoniker": "PL\\Menu\\SearchMenu.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Menu\\SearchMenu.cs",
+              "RelativeToolTip": "PL\\Menu\\SearchMenu.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:51:41.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProjectMenu.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Menu\\ProjectMenu.cs",
+              "RelativeDocumentMoniker": "PL\\Menu\\ProjectMenu.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Menu\\ProjectMenu.cs",
+              "RelativeToolTip": "PL\\Menu\\ProjectMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:51:17.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PositionMenu.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Menu\\PositionMenu.cs",
+              "RelativeDocumentMoniker": "PL\\Menu\\PositionMenu.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Menu\\PositionMenu.cs",
+              "RelativeToolTip": "PL\\Menu\\PositionMenu.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:50:58.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DepartmentMenu.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Menu\\DepartmentMenu.cs",
+              "RelativeDocumentMoniker": "PL\\Menu\\DepartmentMenu.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Menu\\DepartmentMenu.cs",
+              "RelativeToolTip": "PL\\Menu\\DepartmentMenu.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:50:16.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FileRepository.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Repositories\\FileRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\FileRepository.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Repositories\\FileRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\FileRepository.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAowDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:48:50.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "JsonProvider.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Json\\JsonProvider.cs",
+              "RelativeDocumentMoniker": "DAL\\Json\\JsonProvider.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Json\\JsonProvider.cs",
+              "RelativeToolTip": "DAL\\Json\\JsonProvider.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:48:15.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IDataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Json\\IDataProvider.cs",
+              "RelativeDocumentMoniker": "DAL\\Json\\IDataProvider.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Json\\IDataProvider.cs",
+              "RelativeToolTip": "DAL\\Json\\IDataProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:48:02.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:46:59.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Entities\\Project.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Project.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Entities\\Project.cs",
+              "RelativeToolTip": "DAL\\Entities\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:45:55.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Position.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Entities\\Position.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Position.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Entities\\Position.cs",
+              "RelativeToolTip": "DAL\\Entities\\Position.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:45:40.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Department.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Entities\\Department.cs",
+              "RelativeToolTip": "DAL\\Entities\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:45:22.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\DAL\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "DAL\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:44:56.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DTOs.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\DTOs.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\DTOs.cs",
+              "RelativeToolTip": "BLL\\DTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:43:38.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ServiceFactory.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Dependency\\ServiceFactory.cs",
+              "RelativeDocumentMoniker": "BLL\\Dependency\\ServiceFactory.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Dependency\\ServiceFactory.cs",
+              "RelativeToolTip": "BLL\\Dependency\\ServiceFactory.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:31:05.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DtoMappers.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Mappers\\DtoMappers.cs",
+              "RelativeDocumentMoniker": "BLL\\Mappers\\DtoMappers.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Mappers\\DtoMappers.cs",
+              "RelativeToolTip": "BLL\\Mappers\\DtoMappers.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAA3wEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:37:16.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PositionMapper.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Mappers\\PositionMapper.cs",
+              "RelativeDocumentMoniker": "BLL\\Mappers\\PositionMapper.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Mappers\\PositionMapper.cs",
+              "RelativeToolTip": "BLL\\Mappers\\PositionMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:37:39.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ProjectMapper.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Mappers\\ProjectMapper.cs",
+              "RelativeDocumentMoniker": "BLL\\Mappers\\ProjectMapper.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Mappers\\ProjectMapper.cs",
+              "RelativeToolTip": "BLL\\Mappers\\ProjectMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:37:55.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DepartmentModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Models\\DepartmentModel.cs",
+              "RelativeDocumentMoniker": "BLL\\Models\\DepartmentModel.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Models\\DepartmentModel.cs",
+              "RelativeToolTip": "BLL\\Models\\DepartmentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:38:45.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ProjectModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Models\\ProjectModel.cs",
+              "RelativeDocumentMoniker": "BLL\\Models\\ProjectModel.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Models\\ProjectModel.cs",
+              "RelativeToolTip": "BLL\\Models\\ProjectModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:39:33.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PositionModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Models\\PositionModel.cs",
+              "RelativeDocumentMoniker": "BLL\\Models\\PositionModel.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Models\\PositionModel.cs",
+              "RelativeToolTip": "BLL\\Models\\PositionModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:39:09.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "BLL\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwGcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:40:24.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PositionService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Services\\PositionService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\PositionService.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Services\\PositionService.cs",
+              "RelativeToolTip": "BLL\\Services\\PositionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:40:46.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ProjectService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Services\\ProjectService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\ProjectService.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\Services\\ProjectService.cs",
+              "RelativeToolTip": "BLL\\Services\\ProjectService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:41:06.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Tests",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\Tests\\Tests.csproj",
+              "RelativeDocumentMoniker": "Tests\\Tests.csproj",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\Tests\\Tests.csproj",
+              "RelativeToolTip": "Tests\\Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-24T19:54:27.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Program.cs",
+              "RelativeDocumentMoniker": "PL\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Program.cs",
+              "RelativeToolTip": "PL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:53:33.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Menu\\MainMenu.cs",
+              "RelativeDocumentMoniker": "PL\\Menu\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\PL\\Menu\\MainMenu.cs",
+              "RelativeToolTip": "PL\\Menu\\MainMenu.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:50:37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "BLL",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\BLL.csproj",
+              "RelativeDocumentMoniker": "BLL\\BLL.csproj",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\Kursa4\\BLL\\BLL.csproj",
+              "RelativeToolTip": "BLL\\BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-24T19:33:04.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IWorkerService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IWorkerService.cs",
+              "RelativeDocumentMoniker": "..\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IWorkerService.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IWorkerService.cs",
+              "RelativeToolTip": "..\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IWorkerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:32:50.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IProjectService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IProjectService.cs",
+              "RelativeDocumentMoniker": "..\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IProjectService.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IProjectService.cs",
+              "RelativeToolTip": "..\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IProjectService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:32:50.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IPositionService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IPositionService.cs",
+              "RelativeDocumentMoniker": "..\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IPositionService.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IPositionService.cs",
+              "RelativeToolTip": "..\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IPositionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:32:50.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IDepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IDepartmentService.cs",
+              "RelativeDocumentMoniker": "..\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IDepartmentService.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\source\\repos\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IDepartmentService.cs",
+              "RelativeToolTip": "..\\ValuevCorseWork\\ClassLibrary1\\Interfaces\\IDepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:32:50.218Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

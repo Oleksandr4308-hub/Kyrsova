@@ -1,0 +1,19 @@
+﻿namespace BLL.Models;
+public class WorkerModel
+{
+    public int Id { get; set; }
+    public string FirstName { get; set; } = "";
+    public string LastName { get; set; } = "";
+    public string SalaryAccountNumber { get; set; } = "";
+    public int DepartmentId { get; set; }
+    public int PositionId { get; set; }
+
+    public string DepartmentName { get; set; } = "";
+    public string PositionName { get; set; } = "";
+    public int WorkExperienceYears { get; set; }
+    public List<int> ProjectIds { get; set; } = new List<int>();
+    public override string ToString()
+    {
+        return $"{Id}: {FirstName} {LastName}, Відділ: {DepartmentName}, Посада: {PositionName}";
+    }
+}
